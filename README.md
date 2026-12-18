@@ -6,4 +6,4 @@
 
 При повороте экрана после onPause и onStop вызвался onDestroy, затем снова onCreate → onStart → onResume. При сворачивании Activity сохранилась, а при повороте создалась заново.
 
-<img src="result.png" width="660" alt="Результат ActivityLifecycle">
+<img src="result.png" width="100%" alt="Вызовы методов ActivityLifecycle в Logcat Android Studio">
